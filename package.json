@@ -1,0 +1,14 @@
+{
+  "name": "parser-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "probe": "node run.js probe",
+    "run": "node run.js run"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
